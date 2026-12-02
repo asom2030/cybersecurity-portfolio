@@ -1,6 +1,6 @@
 # Cybersecurity Portfolio
 
-**Master's in Cybersecurity **
+Master's in Cybersecurity 
 
 ## About Me
 
